@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Glass Repair Arlington - Professional Windshield & Glass Repair | Mobile Service</title>
+    <meta name="description" content="Expert auto glass repair in Arlington TX. Windshield chips, cracks, door glass & more. Fast mobile repair service to your location. Same-day available. Call (682) 237-6275">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a4d2e;
+            --primary-light: #2d5f3f;
+            --accent: #ff6b35;
+            --dark: #0f1419;
+            --light: #f8f9fa;
+            --glass-blue: #4a90e2;
+            --text: #2c3e50;
+            --text-light: #6c757d;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Work Sans', sans-serif;
+            line-height: 1.7;
+            color: var(--text);
+            background: var(--light);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Crimson Pro', serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        /* Animated Background */
+        .bg-pattern {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            opacity: 0.03;
+            background-image: 
+                linear-gradient(45deg, var(--primary) 25%, transparent 25%),
+                linear-gradient(-45deg, var(--primary) 25%, transparent 25%),
+                linear-gradient(45deg, transparent 75%, var(--primary) 75%),
+                linear-gradient(-45deg, transparent 75%, var(--primary) 75%);
+            background-size: 40px 40px;
+            background-position: 0 0, 0 20px, 20px -20px, -20px 0px;
+            animation: bgSlide 20s linear infinite;
+        }
+
+        @keyframes bgSlide {
+            0% { background-position: 0 0, 0 20px, 20px -20px, -20px 0px; }
+            100% { background-position: 40px 40px, 40px 60px, 60px 20px, 20px 40px; }
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 8s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-30px) scale(1.05); }
+        }
+
+        .logo {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            position: relative;
+            z-index: 1;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .tagline {
+            font-size: 1.3rem;
+            font-weight: 300;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            position: relative;
+            z-index: 1;
+        }
+
+        .btn {
+            padding: 1rem 2.5rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #e55a2b;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 25px rgba(255, 107, 53, 0.4);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background: var(--light);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 25px rgba(255, 255, 255, 0.4);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Stats Bar */
+        .stats-bar {
+            background: white;
+            padding: 2rem;
+            margin: -2rem auto 3rem;
+            position: relative;
+            z-index: 2;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            max-width: 1000px;
+        }
+
+        .stat {
+            text-align: center;
+            padding: 1rem;
+            border-right: 1px solid #e0e0e0;
+        }
+
+        .stat:last-child {
+            border-right: none;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--accent);
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        /* Sections */
+        section {
+            padding: 4rem 0;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60%;
+            height: 4px;
+            background: var(--accent);
+            border-radius: 2px;
+        }
+
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            margin-bottom: 3rem;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            border-left: 4px solid var(--accent);
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-title {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 0.8rem;
+        }
+
+        .service-description {
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* Why Choose Us */
+        .features-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .feature-item {
+            display: flex;
+            gap: 1rem;
+            padding: 1.5rem;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+            transition: all 0.3s ease;
+        }
+
+        .feature-item:hover {
+            transform: translateX(8px);
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.12);
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            color: var(--accent);
+            flex-shrink: 0;
+        }
+
+        .feature-content h3 {
+            font-size: 1.2rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-content p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        /* Map Section */
+        .map-container {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            margin-top: 2rem;
+        }
+
+        .map-wrapper {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .map-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Process Section */
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .process-step {
+            text-align: center;
+            padding: 2rem;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            position: relative;
+        }
+
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: var(--accent);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin: 0 auto 1.5rem;
+        }
+
+        .step-title {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 0.8rem;
+        }
+
+        .step-description {
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* Areas Served */
+        .areas-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .area-tag {
+            background: white;
+            padding: 1rem 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            font-weight: 500;
+            color: var(--primary);
+            transition: all 0.3s ease;
+        }
+
+        .area-tag:hover {
+            background: var(--primary);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        /* Reviews Section */
+        .reviews {
+            background: linear-gradient(135deg, #f6f9fc 0%, #ffffff 100%);
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+        }
+
+        .review-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .rating {
+            font-size: 3rem;
+            color: var(--accent);
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .review-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+            position: relative;
+        }
+
+        .review-stars {
+            color: var(--accent);
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .review-text {
+            color: var(--text);
+            line-height: 1.6;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+
+        .review-author {
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        /* FAQ Section */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: white;
+            margin-bottom: 1rem;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            font-weight: 600;
+            color: var(--primary);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background: #f8f9fa;
+        }
+
+        .faq-answer {
+            padding: 0 1.5rem 1.5rem;
+            color: var(--text-light);
+            line-height: 1.7;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            padding: 4rem 2rem;
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+            margin: 2rem 0;
+        }
+
+        .contact-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .contact-icon {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .contact-value {
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+
+        .contact-value a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s ease;
+        }
+
+        .contact-value a:hover {
+            opacity: 0.8;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 3rem 2rem 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 1rem;
+            color: var(--accent);
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: var(--accent);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .logo {
+                font-size: 2rem;
+            }
+
+            .tagline {
+                font-size: 1rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .stats-bar {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+
+            .stat {
+                border-right: none;
+                border-bottom: 1px solid #e0e0e0;
+                padding-bottom: 1rem;
+            }
+
+            .stat:last-child {
+                border-bottom: none;
+            }
+
+            .contact-info {
+                gap: 2rem;
+            }
+        }
+
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Links styling */
+        .semantic-link {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.3s ease;
+        }
+
+        .semantic-link:hover {
+            border-bottom-color: var(--accent);
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-pattern"></div>
+
+    <!-- Header -->
+    <header>
+        <h1 class="logo">🔧 Auto Glass Repair Arlington</h1>
+        <p class="tagline">Complete Auto Glass Repair Services - Windshield, Door Glass & More - Mobile to You</p>
+        <div class="cta-buttons">
+            <a href="tel:+16822376275" class="btn btn-primary">📞 Call (682) 237-6275</a>
+            <a href="https://www.glassgenie.co/contact-us" class="btn btn-secondary">Schedule Online</a>
+        </div>
+    </header>
+
+    <!-- Stats Bar -->
+    <div class="container">
+        <div class="stats-bar">
+            <div class="stat">
+                <span class="stat-number">4.4★</span>
+                <span class="stat-label">Google Rating</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">41+</span>
+                <span class="stat-label">Reviews</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">Same Day</span>
+                <span class="stat-label">Service Available</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">Lifetime</span>
+                <span class="stat-label">Warranty</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Professional Auto Glass Repair in Arlington, TX</h2>
+            <p class="section-subtitle">Expert repair services for all types of automotive glass damage</p>
+            
+            <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
+                When you need reliable <a href="https://share.google/VbchrPGEoF5hePSnE" class="semantic-link" target="_blank" rel="noopener">auto glass repair in Arlington, Texas</a>, our certified mobile technicians provide comprehensive repair solutions for all your vehicle's glass needs. We specialize in <strong>auto glass repair services</strong> including windshield chip and crack repair, door glass fixes, window regulator repair, and minor glass damage restoration using advanced repair technology and techniques.
+            </p>
+
+            <p style="font-size: 1.1rem; line-height: 1.8;">
+                Our <a href="https://www.glassgenie.co/arlington-tx" class="semantic-link" target="_blank" rel="noopener">Arlington auto glass repair specialists</a> bring professional repair services directly to your location—saving you time and money while restoring your vehicle's glass to optimal condition. From small chips to moderate cracks, we repair what can be fixed and recommend replacement only when necessary.
+            </p>
+        </div>
+    </section>
+
+    <!-- Repair Process -->
+    <section style="background: #f8f9fa;">
+        <div class="container">
+            <h2 class="section-title">Our Auto Glass Repair Process</h2>
+            <p class="section-subtitle">Professional repair in 4 expert steps</p>
+
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">Inspection & Assessment</h3>
+                    <p class="step-description">Thorough evaluation of all glass damage to determine the best repair approach and ensure optimal results.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">Surface Preparation</h3>
+                    <p class="step-description">Professional cleaning and preparation of damaged areas to ensure proper adhesion and lasting repair quality.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">Expert Repair</h3>
+                    <p class="step-description">Application of advanced repair techniques using professional-grade materials and precision tools.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3 class="step-title">Quality Check</h3>
+                    <p class="step-description">Complete inspection and testing to verify repair integrity and restore optimal glass performance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Complete Auto Glass Repair Services</h2>
+            <p class="section-subtitle">Professional repair solutions for all automotive glass damage</p>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">💎</div>
+                    <h3 class="service-title">Windshield Chip Repair</h3>
+                    <p class="service-description">Expert repair for all types of windshield chips including bulls-eye, star breaks, and combination damage. Prevents spreading and restores clarity.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <h3 class="service-title">Windshield Crack Repair</h3>
+                    <p class="service-description">Professional crack repair for damage up to 12 inches. Stops progression and restores structural integrity using advanced resin technology.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🚪</div>
+                    <h3 class="service-title">Door Glass Repair</h3>
+                    <p class="service-description">Repair services for minor door glass scratches, small chips, and edge damage to extend the life of your auto glass.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <h3 class="service-title">Window Regulator Repair</h3>
+                    <p class="service-description">Expert diagnosis and repair of window regulator issues. Restore proper window operation without costly replacement.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🔍</div>
+                    <h3 class="service-title">Glass Scratch Removal</h3>
+                    <p class="service-description">Professional polishing and buffing to remove minor scratches and restore optical clarity to your auto glass.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🚗</div>
+                    <h3 class="service-title">Mobile Repair Service</h3>
+                    <p class="service-description">Convenient mobile auto glass repair at your location throughout Arlington. We come to you with all necessary equipment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section style="background: #f8f9fa;">
+        <div class="container">
+            <h2 class="section-title">Why Choose Our Auto Glass Repair Service?</h2>
+            <p class="section-subtitle">Arlington's trusted auto glass repair experts</p>
+
+            <div class="features-list">
+                <div class="feature-item">
+                    <div class="feature-icon">💰</div>
+                    <div class="feature-content">
+                        <h3>Cost-Effective Solutions</h3>
+                        <p>Auto glass repair is significantly more affordable than replacement. Save money while maintaining your vehicle's original glass.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">⚡</div>
+                    <div class="feature-content">
+                        <h3>Fast Turnaround</h3>
+                        <p>Most auto glass repairs completed in 30-60 minutes. Get back on the road quickly with minimal disruption.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🚐</div>
+                    <div class="feature-content">
+                        <h3>Mobile Convenience</h3>
+                        <p>Professional auto glass repair at your location throughout Arlington. No shop visit required - we come to you.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">✅</div>
+                    <div class="feature-content">
+                        <h3>Certified Expertise</h3>
+                        <p>Trained, experienced technicians using advanced repair techniques and professional-grade materials.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">💼</div>
+                    <div class="feature-content">
+                        <h3>Insurance Approved</h3>
+                        <p>We work with all major insurance companies. Many policies cover auto glass repair with no deductible.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🛡️</div>
+                    <div class="feature-content">
+                        <h3>Lifetime Warranty</h3>
+                        <p>All auto glass repairs backed by lifetime warranty against spreading from the repaired area.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Our Arlington Location</h2>
+            <p class="section-subtitle">Mobile auto glass repair service throughout Arlington and surrounding areas</p>
+
+            <div class="map-container">
+                <div class="map-wrapper">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d27226655.132439964!2d-108.90343512363594!3d33.590608199478524!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864e62dda6ccca35%3A0xcec1634f9fa50868!2sAuto%20Glass%20Arlington%20Texas!5e0!3m2!1sen!2sbd!4v1770474135039!5m2!1sen!2sbd" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div style="text-align: center; margin-top: 2rem;">
+                    <p style="font-size: 1.1rem; color: var(--text-light); margin-bottom: 1rem;">
+                        <strong>📍 Service Location:</strong> 1400 W Interstate 20, Arlington, TX 76017
+                    </p>
+                    <p style="font-size: 1rem; color: var(--text-light);">
+                        We provide mobile auto glass repair - we come to your location!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Areas Served -->
+    <section style="background: #f8f9fa;">
+        <div class="container">
+            <h2 class="section-title">Arlington Areas We Serve</h2>
+            <p class="section-subtitle">Mobile auto glass repair throughout Arlington and nearby communities</p>
+
+            <div class="areas-grid">
+                <div class="area-tag">Downtown Arlington</div>
+                <div class="area-tag">Entertainment District</div>
+                <div class="area-tag">AT&T Stadium Area</div>
+                <div class="area-tag">Globe Life Field Area</div>
+                <div class="area-tag">North Arlington</div>
+                <div class="area-tag">East Arlington</div>
+                <div class="area-tag">West Arlington</div>
+                <div class="area-tag">South Arlington</div>
+                <div class="area-tag">Lake Arlington</div>
+                <div class="area-tag">Viridian</div>
+                <div class="area-tag">Pantego</div>
+                <div class="area-tag">Dalworthington Gardens</div>
+                <div class="area-tag">North Mansfield</div>
+                <div class="area-tag">SE Grand Prairie</div>
+                <div class="area-tag">Kennedale</div>
+            </div>
+
+            <div style="margin-top: 3rem; text-align: center;">
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--primary);">ZIP Codes Served</h3>
+                <p style="font-size: 1.1rem; color: var(--text-light); line-height: 2;">
+                    76001, 76002, 76003, 76004, 76006, 76007, 76010, 76011, 76012, 76013, 76014, 76015, 76016, 76017, 76018, 76019, 76094, 76096, 76120, 75052
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section>
+        <div class="container">
+            <div class="reviews">
+                <div class="review-header">
+                    <h2 class="section-title">Customer Reviews</h2>
+                    <div class="rating">4.4 ★★★★☆</div>
+                    <p style="color: var(--text-light); font-size: 1.1rem;">Based on 41 Google Reviews</p>
+                </div>
+
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"Great experience for my windshield replacement at Auto Glass Arlington. Fast service quality work 👌"</p>
+                        <p class="review-author">- Goat Tapper</p>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"They did my door glass replacement at my door step with finesse and precision. Really happy. Big thanks to Auto Glass Arlington Texas."</p>
+                        <p class="review-author">- Dennis Parker</p>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"They came to my home while I wasn't there and fixed my rear window quickly and efficiently. The whole process was hassle-free, and their professionalism really stood out."</p>
+                        <p class="review-author">- Shraddha Bhatta</p>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"I'm very pleased with my windshield replacement. The technicians came to my home, were professional, and did a great job with the installation. Truly a satisfied customer!"</p>
+                        <p class="review-author">- Feven Berhanu</p>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"Excelente servicio muy buena calidad y muy amable y atento, hace trabajos a domicilio. Tiene mucha experiencia 💪"</p>
+                        <p class="review-author">- Jesus Rivas</p>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 2rem;">
+                    <a href="https://search.google.com/local/writereview?placeid=ChIJE6KAcW-fToYR-E_AMGEClVw" class="btn btn-primary" target="_blank" rel="noopener">Write a Review</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section style="background: #f8f9fa;">
+        <div class="container">
+            <h2 class="section-title">Auto Glass Repair FAQs</h2>
+            <p class="section-subtitle">Common questions about auto glass repair services</p>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What types of auto glass damage can be repaired?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        We can repair windshield chips, cracks under 12 inches, minor door glass damage, window regulator issues, and surface scratches. Severe damage or cracks in critical areas may require replacement.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How long does auto glass repair take?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Most auto glass repairs are completed in 30-60 minutes depending on the type and extent of damage. Windshield chip repairs often take just 30 minutes.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Is auto glass repair covered by insurance?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Many comprehensive insurance policies cover auto glass repair with no deductible. We work with all major insurance carriers and can help verify your coverage and handle the claims process.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Should I repair or replace damaged auto glass?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Repair is preferred when possible - it's faster, more affordable, and maintains your vehicle's original glass. We'll assess the damage and recommend repair if suitable, or replacement if necessary for safety.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Will repaired auto glass be as strong as before?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, professional auto glass repair restores structural integrity. Our advanced resin technology and expert techniques ensure repaired glass maintains its strength and safety features.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Do you offer mobile auto glass repair service?</span>
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes! We provide mobile auto glass repair throughout Arlington and surrounding areas. We bring all necessary equipment to your location - home, office, or roadside.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section>
+        <div class="container">
+            <div class="contact-section">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Need Auto Glass Repair?</h2>
+                <p style="font-size: 1.2rem; margin-bottom: 2rem; opacity: 0.95;">Contact us today for fast, professional mobile auto glass repair service</p>
+
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-label">Call Us</div>
+                        <div class="contact-value"><a href="tel:+16822376275">(682) 237-6275</a></div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-label">Service Area</div>
+                        <div class="contact-value">Arlington, TX DFW Area</div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">🕐</div>
+                        <div class="contact-label">Hours</div>
+                        <div class="contact-value">7:00 AM - 7:00 PM Daily</div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 2rem;">
+                    <a href="https://www.glassgenie.co/contact-us" class="btn btn-primary" style="background: white; color: var(--primary);">Schedule Auto Glass Repair</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Auto Glass Repair Arlington</h3>
+                <p style="color: rgba(255, 255, 255, 0.7); margin-bottom: 1rem;">
+                    Professional mobile auto glass repair services for windshields, door glass, and more serving Arlington, TX and surrounding areas.
+                </p>
+                <p style="color: rgba(255, 255, 255, 0.7);">
+                    📍 1400 W Interstate 20<br>
+                    Arlington, TX 76017
+                </p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Our Services</h3>
+                <ul>
+                    <li><a href="https://www.glassgenie.co/windshield-repair-arlington-tx">Windshield Repair</a></li>
+                    <li><a href="https://www.glassgenie.co/windshield-replacement-arlington-tx">Windshield Replacement</a></li>
+                    <li><a href="https://www.glassgenie.co/auto-glass-replacement-arlington-tx">Auto Glass Replacement</a></li>
+                    <li><a href="https://www.glassgenie.co/auto-door-glass-replacement-arlington-tx">Door Glass Repair</a></li>
+                    <li><a href="https://www.glassgenie.co/door-window-regulator-arlington-tx">Window Regulator Repair</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="https://www.glassgenie.co">Home</a></li>
+                    <li><a href="https://www.glassgenie.co/about-us">About Us</a></li>
+                    <li><a href="https://www.glassgenie.co/locations">Locations</a></li>
+                    <li><a href="https://www.glassgenie.co/blog">Blog</a></li>
+                    <li><a href="https://www.glassgenie.co/contact-us">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <ul>
+                    <li><a href="https://share.google/VbchrPGEoF5hePSnE" target="_blank" rel="noopener">Google Business Profile</a></li>
+                    <li><a href="https://www.glassgenie.co/arlington-tx" target="_blank" rel="noopener">Arlington Services Page</a></li>
+                    <li><a href="tel:+16822376275">Call: (682) 237-6275</a></li>
+                    <li><a href="mailto:[email protected]">Email Us</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Auto Glass Repair Arlington. All rights reserved. | Professional Mobile Auto Glass Repair Service</p>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const faqItem = question.parentElement;
+                const answer = faqItem.querySelector('.faq-answer');
+                const icon = question.querySelector('span:last-child');
+                
+                if (answer.style.display === 'block') {
+                    answer.style.display = 'none';
+                    icon.textContent = '+';
+                } else {
+                    document.querySelectorAll('.faq-answer').forEach(a => a.style.display = 'none');
+                    document.querySelectorAll('.faq-question span:last-child').forEach(i => i.textContent = '+');
+                    answer.style.display = 'block';
+                    icon.textContent = '−';
+                }
+            });
+        });
+
+        // Smooth scroll for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
